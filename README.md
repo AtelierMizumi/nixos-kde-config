@@ -1,6 +1,6 @@
 # NixOS + KDE Plasma 6
 
-My laptop's NixOS configuration as a flake: Plasma 6 set up declaratively with [plasma-manager](https://github.com/nix-community/plasma-manager), and everything else through [Home Manager](https://github.com/nix-community/home-manager).
+My laptop's NixOS configuration as a flake: Plasma 6 set up declaratively with [plasma-manager](https://github.com/nix-community/plasma-manager), and my applications and shell through [Home Manager](https://github.com/nix-community/home-manager).
 
 ![Plasma desktop](assets/screenshots/desktop.png)
 
